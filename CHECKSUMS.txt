@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+aca2ded5aed1dd199f5be47d447b0541403798c7bafb4d037fa89b244e179e65  sc_finance_win_lin_v1.0.0.zip
+c971ac7877efa845efe31bba28ec7d91f8ac2138de1eb9d0f3a95588726cc704  install_finance.ps1
